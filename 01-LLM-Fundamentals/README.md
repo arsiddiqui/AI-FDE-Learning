@@ -1,6 +1,19 @@
 # LLMs, tokens, context
 
-**Status:** Planned — implementation not started.
+**Status:** In progress — Lesson 01 prepared and tested; learner checkpoint pending. Local-model lab not started.
+
+## Guided lessons
+
+Start with [Lesson 01: next-token prediction](lesson-01/README.md). It includes complete C# and Python examples, PowerShell commands, tests, exercises, security notes, and interview questions.
+
+We will work through this sequence at your pace:
+
+1. Next-token prediction, training versus inference, and why plausible answers can be wrong.
+2. Real tokenization and token-count experiments.
+3. Context windows, output budgets, and conversation history.
+4. Local-model inference, generation settings, answer comparison, and measured latency.
+
+Only Lesson 01 is implemented so far. Before continuing, explain the checkpoint answers in your own words and run or modify the exercise. Module completion requires the original lab and definition of done below, plus your confirmation of understanding. Code passing tests alone does not establish learning completion.
 
 ## Lab
 Run a local model and compare answers and latency.
