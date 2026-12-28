@@ -1,17 +1,30 @@
 # AI FDE Learning
 
-A 24-week hands-on learning portfolio for AI Forward Deployed Engineering, focused on C#, Python, RAG, agents, MCP, A2A, enterprise deployment, AI security and evaluation.
-
-## Start here
+24-week hands-on portfolio for AI Forward Deployed Engineering. C#, Python, RAG, agents, MCP, A2A, deployment, AI security and evaluation.
 
 - [Learning roadmap](LEARNING-ROADMAP.md)
 - [Agent instructions](AGENTS.md)
-- [Project progress](PROGRESS.md)
+- [Progress checklist](PROGRESS.md)
 
-## Approach
+## Learning modules
 
-Study the concepts, implement each lab, write tests, record results, and document trade-offs. Use synthetic data and local infrastructure by default. Never commit secrets, proprietary data, or private infrastructure details.
+- [01-LLM-Fundamentals](01-LLM-Fundamentals/README.md) — LLMs, tokens, context
+- [02-Prompt-Engineering](02-Prompt-Engineering/README.md) — Prompting and structured output
+- [03-Embeddings](03-Embeddings/README.md) — Embeddings and similarity
+- [04-RAG-Application](04-RAG-Application/README.md) — Retrieval and grounding
+- [05-Function-Calling](05-Function-Calling/README.md) — Controlled tool use
+- [06-AI-Agents](06-AI-Agents/README.md) — Agent workflows
+- [07-MCP-Server](07-MCP-Server/README.md) — MCP server
+- [08-MCP-Client](08-MCP-Client/README.md) — MCP client
+- [09-A2A-Multi-Agent](09-A2A-Multi-Agent/README.md) — Agent interoperability
+- [10-Model-Optimization](10-Model-Optimization/README.md) — Quality, cost and speed
+- [11-Enterprise-AI-API](11-Enterprise-AI-API/README.md) — Scalable APIs
+- [12-AI-Data-Pipelines](12-AI-Data-Pipelines/README.md) — Data pipelines
+- [13-Docker-Podman](13-Docker-Podman/README.md) — Containers
+- [14-Kubernetes](14-Kubernetes/README.md) — Orchestration
+- [15-AI-Security-Lab](15-AI-Security-Lab/README.md) — AI security
+- [16-AI-Evaluations](16-AI-Evaluations/README.md) — Evaluation
+- [17-AI-Observability](17-AI-Observability/README.md) — Monitoring and tracing
+- [18-Enterprise-AI-Capstone](18-Enterprise-AI-Capstone/README.md) — Integrated delivery
 
-## Schedule
-
-8–10 hours per week for 24 weeks. Start with `01-LLM-Fundamentals` and progress through the capstone. Each folder contains a lab brief; implementations are intentionally left for the learning exercises.
+All labs are planned starter briefs, not completed implementations. Use synthetic data and local infrastructure; never commit private data or secrets.

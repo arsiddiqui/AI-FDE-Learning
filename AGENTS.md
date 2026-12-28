@@ -1,0 +1,3 @@
+# Coding agent instructions
+
+Work on one learning module at a time. Explain the concepts before implementation. Provide Windows PowerShell setup commands, working code, tests, architecture notes and reproducible results. Prefer .NET/C#, Python for experiments, PostgreSQL/pgvector, Kafka and local containers. Pin compatible dependencies. Use synthetic data only; never include corporate endpoints, customer records, credentials or secrets. Read-only tools by default; enforce authorization outside the model. Do not deploy paid resources without approval. Record blockers and actual test results; never fabricate successful runs. Update PROGRESS.md only for completed work. Keep changes scoped and request approval before merging or pushing further implementation changes.
