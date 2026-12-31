@@ -1,6 +1,6 @@
 # LLMs, tokens, context
 
-**Status:** In progress — Lessons 01 and 02 core checkpoints completed. Next: hands-on context budgeting. Local-model lab not started.
+**Status:** Lessons 01 and 02 core checkpoints completed. All four labs ran successfully. Final learner review pending.
 
 ## Guided lessons
 
@@ -13,7 +13,7 @@ We will work through this sequence at your pace:
 3. Context windows, output budgets, and conversation history.
 4. Local-model inference, generation settings, answer comparison, and measured latency.
 
-Continue with [Lesson 02: real tokenization](lesson-02/README.md). Lessons 01 and 02 are implemented. Module completion requires the original lab and definition of done below, plus your confirmation of understanding. Code passing tests alone does not establish learning completion.
+Review [tokenization](lesson-02/README.md), [context budgeting](lesson-03/README.md) and [local inference and final checkpoint](lesson-04/README.md). We will mark Module 01 complete after reviewing your answers.
 
 ## Lab
 Run a local model and compare answers and latency.
