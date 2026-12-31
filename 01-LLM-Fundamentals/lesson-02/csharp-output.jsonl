@@ -1,0 +1,7 @@
+{"text":"hello world","ids":[15339,1917],"count":2,"decoded":"hello world"}
+{"text":"hello world!","ids":[15339,1917,0],"count":3,"decoded":"hello world!"}
+{"text":" hello world","ids":[24748,1917],"count":2,"decoded":" hello world"}
+{"text":"hello  world","ids":[15339,220,1917],"count":3,"decoded":"hello  world"}
+{"text":"Ticket DEMO-42 is closed.","ids":[35158,51914,46,12,2983,374,8036,13],"count":8,"decoded":"Ticket DEMO-42 is closed."}
+{"text":"Caf\u00E9 \u2615","ids":[34,2642,978,26182,243],"count":5,"decoded":"Caf\u00E9 \u2615"}
+{"text":"","ids":[],"count":0,"decoded":""}

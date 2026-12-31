@@ -1,5 +1,7 @@
 # Lesson 01: How next-token prediction becomes an answer
 
+**Learner checkpoint update — December 29, 2026:** Core checkpoint completed in conversation. Learner confirmed both examples printed `Greedy next token: open`, reported seven tests passed, and correctly answered proportional scaling and context-budget questions. Optional code-extension exercises remain unconfirmed. Continue with [Lesson 02](../lesson-02/README.md). The preparation results below are the historical record of the initial run.
+
 Learning target: explain what an LLM predicts, distinguish training from inference, and explain why a likely completion is not verified truth. Allow 30–45 minutes, including exercises.
 
 ## 1. Understand the concept before running code
