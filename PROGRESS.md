@@ -2,15 +2,15 @@
 
 ## Completed lesson checkpoints
 
-- [x] Module 01 lab implementation and instructor verification, December 30, 2026. [Budgeting](01-LLM-Fundamentals/lesson-03/README.md) passed 9 C# checks and 6 Python tests. [Local inference](01-LLM-Fundamentals/lesson-04/README.md) passed 5 C# checks and 6 Python tests. Both clients ran against local Qwen3. Final learner review remains open.
+- [x] Module 01 lab implementation and instructor verification, December 30, 2026. [Budgeting](01-LLM-Fundamentals/lesson-03/README.md) passed 9 C# checks and 6 Python tests. [Local inference](01-LLM-Fundamentals/lesson-04/README.md) passed 5 C# checks and 6 Python tests. Both clients ran against local Qwen3. Final review completed. The learner identified the two-token deficit and confirmed that restarting requires no repeat download. We reviewed why sampling can repeat an answer without guaranteeing it and how loading affects latency.
 
-- [x] Module 01 / Lesson 02 core checkpoint — December 30, 2026: learner supplied C# output `PASS: 11 checks` and Python output showing all five test methods as `ok` (final summary line not included). Demonstrated token-ID reversibility/privacy and correctly calculated six unused tokens from a 20-token capacity, eight input tokens, and six reserved output tokens. Extension exercises and learner cross-language comparison were not confirmed. Module 01 remains incomplete.
+- [x] Module 01 / Lesson 02 core checkpoint — December 30, 2026: learner supplied C# output `PASS: 11 checks` and Python output showing all five test methods as `ok` (final summary line not included). Demonstrated token-ID reversibility/privacy and correctly calculated six unused tokens from a 20-token capacity, eight input tokens, and six reserved output tokens. Extension exercises and learner cross-language comparison were not confirmed.
 
-- [x] Module 01 / Lesson 01 core checkpoint — December 29, 2026: learner confirmed both examples selected `open` and reported all seven tests passed; demonstrated prediction versus truth, unchanged probabilities when counts scale, and context-budget arithmetic. Optional extension exercises were not confirmed. This does not complete Module 01.
+- [x] Module 01 / Lesson 01 core checkpoint — December 29, 2026: learner confirmed both examples selected `open` and reported all seven tests passed; demonstrated prediction versus truth, unchanged probabilities when counts scale, and context-budget arithmetic. Optional extension exercises were not confirmed.
 
 ## Module completion
 
-- [ ] 01-LLM-Fundamentals — LLMs, tokens, context
+- [x] 01-LLM-Fundamentals — LLMs, tokens, context
 - [ ] 02-Prompt-Engineering — Prompting and structured output
 - [ ] 03-Embeddings — Embeddings and similarity
 - [ ] 04-RAG-Application — Retrieval and grounding
