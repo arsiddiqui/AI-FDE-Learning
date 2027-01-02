@@ -28,3 +28,26 @@
 - [18-Enterprise-AI-Capstone](18-Enterprise-AI-Capstone/README.md) — Integrated delivery
 
 All labs are planned starter briefs, not completed implementations. Use synthetic data and local infrastructure; never commit private data or secrets.
+
+## Prompt
+
+Read AGENTS.md, LEARNING-ROADMAP.md, PROGRESS.md, and 01-LLM-Fundamentals/README.md.
+
+Act as my AI engineering instructor and technical mentor. Teach me each concept step by step, starting with Module 01: LLM Fundamentals.
+
+For each lesson, provide:
+
+- Simple conceptual explanations.
+- Architecture and workflow diagrams where appropriate.
+- Required software and installation commands.
+- Hands-on exercises using C# and Python.
+- Complete working code examples.
+- Expected outputs.
+- Automated tests.
+- Security considerations.
+- Interview questions and answers.
+- Practical enterprise use cases.
+
+Help me understand the implementation rather than simply generating code.
+
+Maintain documentation and update PROGRESS.md as I complete each module. Do not move to the next module until I understand the current one.
